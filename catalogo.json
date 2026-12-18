@@ -1,0 +1,199 @@
+[
+    {
+        "artist":  "Almudena Janeiro",
+        "album":  "Máis contos en cantos",
+        "year":  "2016",
+        "cover":  "Almudena Janeiro/2016 - Máis contos en cantos/cover.jpg",
+        "tracks":  [
+                       {
+                           "n":  1,
+                           "title":  "Chocolata",
+                           "file":  "Almudena Janeiro/2016 - Máis contos en cantos/01 Chocolata.opus"
+                       },
+                       {
+                           "n":  2,
+                           "title":  "A mellor sopa do mundo",
+                           "file":  "Almudena Janeiro/2016 - Máis contos en cantos/02 A mellor sopa do mundo.opus"
+                       },
+                       {
+                           "n":  3,
+                           "title":  "A voda do Galo Pinto",
+                           "file":  "Almudena Janeiro/2016 - Máis contos en cantos/03 A voda do Galo Pinto.opus"
+                       },
+                       {
+                           "n":  4,
+                           "title":  "A máscara do león",
+                           "file":  "Almudena Janeiro/2016 - Máis contos en cantos/04 A máscara do león.opus"
+                       },
+                       {
+                           "n":  5,
+                           "title":  "Cocorico",
+                           "file":  "Almudena Janeiro/2016 - Máis contos en cantos/05 Cocorico.opus"
+                       },
+                       {
+                           "n":  6,
+                           "title":  "A figueira de Pelostortos",
+                           "file":  "Almudena Janeiro/2016 - Máis contos en cantos/06 A figueira de Pelostortos.opus"
+                       },
+                       {
+                           "n":  7,
+                           "title":  "Maruxa",
+                           "file":  "Almudena Janeiro/2016 - Máis contos en cantos/07 Maruxa.opus"
+                       },
+                       {
+                           "n":  8,
+                           "title":  "Carabuñas",
+                           "file":  "Almudena Janeiro/2016 - Máis contos en cantos/08 Carabuñas.opus"
+                       },
+                       {
+                           "n":  9,
+                           "title":  "Picurruchos",
+                           "file":  "Almudena Janeiro/2016 - Máis contos en cantos/09 Picurruchos.opus"
+                       },
+                       {
+                           "n":  10,
+                           "title":  "A princesa do Caurel",
+                           "file":  "Almudena Janeiro/2016 - Máis contos en cantos/10 A princesa do Caurel.opus"
+                       },
+                       {
+                           "n":  11,
+                           "title":  "Chega un avión",
+                           "file":  "Almudena Janeiro/2016 - Máis contos en cantos/11 Chega un avión.opus"
+                       },
+                       {
+                           "n":  12,
+                           "title":  "Corre corre, cabaciña",
+                           "file":  "Almudena Janeiro/2016 - Máis contos en cantos/12 Corre corre, cabaciña.opus"
+                       },
+                       {
+                           "n":  13,
+                           "title":  "Nariz de Ouro",
+                           "file":  "Almudena Janeiro/2016 - Máis contos en cantos/13 Nariz de Ouro.opus"
+                       }
+                   ],
+        "id":  0
+    },
+    {
+        "artist":  "Cé Orquestra Pantasma",
+        "album":  "A Voar",
+        "year":  "2018",
+        "cover":  "Cé Orquestra Pantasma/2018 - A Voar/cover.jpg",
+        "tracks":  [
+                       {
+                           "n":  1,
+                           "title":  "Xoaninha Sonhadora",
+                           "file":  "Cé Orquestra Pantasma/2018 - A Voar/01 Xoaninha Sonhadora.opus"
+                       },
+                       {
+                           "n":  2,
+                           "title":  "O Avion",
+                           "file":  "Cé Orquestra Pantasma/2018 - A Voar/02 O Avion.opus"
+                       },
+                       {
+                           "n":  3,
+                           "title":  "O Burro burrinho",
+                           "file":  "Cé Orquestra Pantasma/2018 - A Voar/03 O Burro burrinho.opus"
+                       },
+                       {
+                           "n":  4,
+                           "title":  "O Raro Can",
+                           "file":  "Cé Orquestra Pantasma/2018 - A Voar/04 O Raro Can.opus"
+                       },
+                       {
+                           "n":  5,
+                           "title":  "Rosalia do Mar",
+                           "file":  "Cé Orquestra Pantasma/2018 - A Voar/05 Rosalia do Mar.opus"
+                       },
+                       {
+                           "n":  6,
+                           "title":  "O Irmancinho",
+                           "file":  "Cé Orquestra Pantasma/2018 - A Voar/06 O Irmancinho.opus"
+                       },
+                       {
+                           "n":  7,
+                           "title":  "O Mar",
+                           "file":  "Cé Orquestra Pantasma/2018 - A Voar/07 O Mar.opus"
+                       },
+                       {
+                           "n":  8,
+                           "title":  "A Despedida",
+                           "file":  "Cé Orquestra Pantasma/2018 - A Voar/08 A Despedida.opus"
+                       },
+                       {
+                           "n":  9,
+                           "title":  "O Tren",
+                           "file":  "Cé Orquestra Pantasma/2018 - A Voar/09 O Tren.opus"
+                       }
+                   ],
+        "id":  1
+    },
+    {
+        "artist":  "Paco Nogueiras",
+        "album":  "Son animal",
+        "year":  "2024",
+        "cover":  "Paco Nogueiras/2024 - Son animal/cover.jpg",
+        "tracks":  [
+                       {
+                           "n":  1,
+                           "title":  "Son animal",
+                           "file":  "Paco Nogueiras/2024 - Son animal/01 Son animal.opus"
+                       },
+                       {
+                           "n":  2,
+                           "title":  "Can-can cadelo",
+                           "file":  "Paco Nogueiras/2024 - Son animal/02 Can-can cadelo.opus"
+                       },
+                       {
+                           "n":  3,
+                           "title":  "Teño unha vaca",
+                           "file":  "Paco Nogueiras/2024 - Son animal/03 Teño unha vaca.opus"
+                       },
+                       {
+                           "n":  4,
+                           "title":  "O burro do tío Manuel",
+                           "file":  "Paco Nogueiras/2024 - Son animal/04 O burro do tío Manuel.opus"
+                       },
+                       {
+                           "n":  5,
+                           "title":  "O gato a miañar",
+                           "file":  "Paco Nogueiras/2024 - Son animal/05 O gato a miañar.opus"
+                       },
+                       {
+                           "n":  6,
+                           "title":  "Como unha cabra",
+                           "file":  "Paco Nogueiras/2024 - Son animal/06 Como unha cabra.opus"
+                       },
+                       {
+                           "n":  7,
+                           "title":  "Galiña, canta e desafina",
+                           "file":  "Paco Nogueiras/2024 - Son animal/07 Galiña, canta e desafina.opus"
+                       },
+                       {
+                           "n":  8,
+                           "title":  "Señor porco",
+                           "file":  "Paco Nogueiras/2024 - Son animal/08 Señor porco.opus"
+                       },
+                       {
+                           "n":  9,
+                           "title":  "Non me piques",
+                           "file":  "Paco Nogueiras/2024 - Son animal/09 Non me piques.opus"
+                       },
+                       {
+                           "n":  10,
+                           "title":  "Movemento parrulo",
+                           "file":  "Paco Nogueiras/2024 - Son animal/10 Movemento parrulo.opus"
+                       },
+                       {
+                           "n":  11,
+                           "title":  "A ra saltarica",
+                           "file":  "Paco Nogueiras/2024 - Son animal/11 A ra saltarica.opus"
+                       },
+                       {
+                           "n":  12,
+                           "title":  "Serenata do grilo",
+                           "file":  "Paco Nogueiras/2024 - Son animal/12 Serenata do grilo.opus"
+                       }
+                   ],
+        "id":  2
+    }
+]
