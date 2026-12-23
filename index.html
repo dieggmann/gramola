@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>Mi música</title>
+<title>Música Anxo</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -193,7 +193,7 @@ main{max-width:1400px;margin:0 auto;padding-bottom:16px}
   <button id="back" hidden aria-label="Volver a todos los discos">
     <svg viewBox="0 0 24 24"><path d="M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20z"/></svg>
   </button>
-  <input id="q" type="search" placeholder="Buscar disco, artista, pista o año" autocomplete="off" enterkeyhint="search" aria-label="Buscar">
+  <input id="q" type="search" placeholder="Busca disco, artista, pista ou ano" autocomplete="off" enterkeyhint="search" aria-label="Buscar">
   <button id="viewmode"></button>
 </header>
 
@@ -209,7 +209,7 @@ main{max-width:1400px;margin:0 auto;padding-bottom:16px}
     <button id="pc" aria-label="Ir al disco que suena" tabindex="-1"></button>
     <div class="meta" id="meta">
       <b id="pt">Nada en reproducción</b>
-      <small id="pa">Elige un disco</small>
+      <small id="pa">Escolle un disco</small>
     </div>
     <div class="ctl">
       <button id="prev" aria-label="Pista anterior" disabled><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zM9.5 12 18 6v12z"/></svg></button>
@@ -446,9 +446,9 @@ function updateUI() {
   const t = has ? cur.album.tracks[cur.idx] : null;
 
   pt.textContent = has ? t.title : "Nada en reproducción";
-  pa.textContent = has ? cur.album.artist : "Elige un disco";
+  pa.textContent = has ? cur.album.artist : "Escolle un disco";
   pc.innerHTML = has ? img(cur.album) : "";
-  document.title = has ? `${t.title} — ${cur.album.artist}` : "Mi música";
+  document.title = has ? `${t.title} — ${cur.album.artist}` : "Música Anxo";
 
   pp.innerHTML = playing ? ICON.pause : ICON.play;
   pp.setAttribute("aria-label", playing ? "Pausar" : "Reproducir");
